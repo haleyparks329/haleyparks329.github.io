@@ -37,6 +37,17 @@ export const simpleSite = {
         "377 commits since April. The agents bring the personality; plain, dependable code keeps track of the work.",
     },
   ],
+  standalones: {
+    line: "Small slices of my bigger projects, broken out so I can explain each one in depth.",
+    repo: "https://github.com/haleyparks329/standalones",
+    projects: [
+      {
+        title: "Procedural Agents",
+        href: "https://haleyparks329.github.io/standalones/procedural-agents/",
+        line: "What would your AI agent look like if its shape came from how you actually use it? Move the sliders and watch two agents grow, one interaction at a time.",
+      },
+    ],
+  },
   others: [
     {
       title: "Bridget",
