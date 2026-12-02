@@ -6,19 +6,23 @@
 export const simpleSite = {
   hello: "Hi, I’m Haley!",
   tagline:
-    "I’m a software engineer focused on AI products, intelligent systems, and making technology a little more human.",
+    "I’m a software engineer, a builder, and an unnecessarily curious person. Most recently, my work has focused on AI products, intelligent systems, and making technology a little more human.",
   intro: [
-    "I like messy problems. The ones where the hard part isn’t necessarily writing the code, but figuring out what the system should actually do. My background spans software engineering, business analysis, and data analytics, so I tend to find myself somewhere between product, data, and engineering.",
+    "I like being given a problem and the freedom to figure it out. If I don’t know how to do something, I’ll learn. If something doesn’t exist, I’ll probably try to build it. And sometimes I build things simply because I think they would be cool.",
+    "My background spans software engineering, business analysis, and data analytics. I’ve never been particularly good at staying within the boundaries of one discipline, nor do I really want to. I enjoy understanding people, figuring out what they need, and building the technology to make it happen.",
     "A question I keep coming back to is: **why is the human still the orchestration layer?**",
-    "We spend so much time remembering context, moving information between applications, and telling computers how to do things we’ve already told them a hundred times. I think computers can do better than that. And I think we can build systems that adapt to people, rather than constantly asking people to adapt to software.",
-    "Outside of work, I experiment with what that might look like. I’m building a longitudinal model of myself, a little world populated by AI agents, and whatever other ideas I get curious enough to try.",
-    "I believe technology should be personal, accessible, and genuinely fun to use. More than anything, I want to build things that make people curious about what they could create themselves.",
+    "We spend so much time remembering context, moving information between applications, and telling computers how to do things we’ve already told them a hundred times.",
+    "I want computers to do computer work so humans can do human work.",
+    "Outside of work, I experiment with what that might look like. I’m building a longitudinal model of myself, a little world populated by AI agents, and whatever other ideas I get curious enough to try. My personal projects are where I get to ask ridiculous questions and see how far I can take them.",
+    "I believe technology should be for everyone, not just people who work at fancy tech companies. One of the things that excites me most about AI is how much smaller the gap between having an idea and being able to build it is becoming.",
+    "More than anything, I genuinely love technology. I want to build things that make other people excited about it, too.",
   ],
   philosophies: [
-    "A model of you should be something you can look inside. I keep what was measured, what was guessed, and what was confirmed apart, and nothing becomes true just because a model said it.",
-    "Let AI interpret, and let ordinary software keep the promises. Models are great at reading, summarizing, and judgment calls. State, permissions, and who’s allowed to change what belong in plain code, so you can always tell why something happened.",
-    "Take away the busywork, not the judgment. I don’t want people out of the loop. I want them to stop being the glue between systems, so their attention goes to the decisions that actually need a person.",
-    "Sometimes I build things just because they’re cool. Not every project needs a business case, and a lot of what I know came from following a “wait, could I…?” further than I probably should have.",
+    "Make computers do computer work. Take away the busywork, not the judgment. I don’t want people out of the loop. I want them to stop being the glue between systems.",
+    "Let AI interpret, and let ordinary software keep the promises. Models are great at interpretation, reasoning, and judgment calls. State, permissions, and system boundaries should be explicit and understandable.",
+    "A model of you should be something you can look inside. I keep what was measured, what was guessed, and what was confirmed apart. Nothing becomes true just because a model said it.",
+    "Complexity is not a feature. I want to build systems that handle complexity instead of passing it back to people. Technology should adapt to us, not the other way around.",
+    "Build things just because they’re cool. Not every project needs a business case. A lot of what I know came from following a “wait, could I…?” further than I probably should have.",
   ],
   substackUrl: "https://haleyparks329.substack.com",
   featured: [
