@@ -30,7 +30,15 @@ const bare = (url: string) => url.replace(/^https:\/\//, "");
       <section id="philosophies">
         <h2>Building philosophies</h2>
         <ul>
-          {s.philosophies.map((text) => <li>{text}</li>)}
+          {
+            s.philosophies.map((text) => (
+              <li>
+                {text
+                  .split(/\*\*(.+?)\*\*/)
+                  .map((bit, i) => (i % 2 ? <strong>{bit}</strong> : bit))}
+              </li>
+            ))
+          }
         </ul>
       </section>
 

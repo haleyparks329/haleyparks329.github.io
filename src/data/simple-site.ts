@@ -1,7 +1,7 @@
 // The simple site's words, in one place. Edit anything here; the home page and the two
 // project pages read from this file. Moved from the living-grid prototype on 2026-11-15.
 // Essays come from Substack at build time, so they are not listed here.
-// In `intro`, each string is a paragraph, and **double asterisks** make text bold.
+// In `intro`, each string is a paragraph. In `intro` and `philosophies`, **double asterisks** make text bold.
 
 export const simpleSite = {
   hello: "Hi, I’m Haley!",
@@ -18,11 +18,11 @@ export const simpleSite = {
     "More than anything, I genuinely love technology. I want to build things that make other people excited about it, too.",
   ],
   philosophies: [
-    "Make computers do computer work. Take away the busywork, not the judgment. I don’t want people out of the loop. I want them to stop being the glue between systems.",
-    "Let AI interpret, and let ordinary software keep the promises. Models are great at interpretation, reasoning, and judgment calls. State, permissions, and system boundaries should be explicit and understandable.",
-    "A model of you should be something you can look inside. I keep what was measured, what was guessed, and what was confirmed apart. Nothing becomes true just because a model said it.",
-    "Complexity is not a feature. I want to build systems that handle complexity instead of passing it back to people. Technology should adapt to us, not the other way around.",
-    "Build things just because they’re cool. Not every project needs a business case. A lot of what I know came from following a “wait, could I…?” further than I probably should have.",
+    "**Make computers do computer work.** Take away the busywork, not the judgment. I don’t want people out of the loop. I want them to stop being the glue between systems.",
+    "**Let AI interpret, and let ordinary software keep the promises.** Models are great at interpretation, reasoning, and judgment calls. State, permissions, and system boundaries should be explicit and understandable.",
+    "**A model of you should be something you can look inside.** I keep what was measured, what was guessed, and what was confirmed apart. Nothing becomes true just because a model said it.",
+    "**Complexity is not a feature.** I want to build systems that handle complexity instead of passing it back to people. Technology should adapt to us, not the other way around.",
+    "**Build things just because they’re cool.** Not every project needs a business case. A lot of what I know came from following a “wait, could I…?” further than I probably should have.",
   ],
   substackUrl: "https://haleyparks329.substack.com",
   featured: [
