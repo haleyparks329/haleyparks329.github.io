@@ -52,3 +52,13 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      # Tell Bing and other IndexNow engines (not Google) which pages exist.
+      # Only on pushes, not the 6-hourly Substack refresh. Key file: public/27fb58a594b71abbefeb06ca107072e0.txt
+      - name: Notify IndexNow
+        if: github.event_name == 'push'
+        continue-on-error: true
+        run: |
+          urls=$(curl -fsS https://haleyparks329.github.io/sitemap-0.xml | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' | jq -R . | jq -s .)
+          jq -n --argjson urls "$urls" '{host: "haleyparks329.github.io", key: "27fb58a594b71abbefeb06ca107072e0", keyLocation: "https://haleyparks329.github.io/27fb58a594b71abbefeb06ca107072e0.txt", urlList: $urls}' \
+            | curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" --data @- https://api.indexnow.org/indexnow
