@@ -48,7 +48,7 @@ export const simpleSite = {
       {
         title: "Procedural Agents",
         href: "https://haleyparks329.github.io/standalones/procedural-agents/",
-        line: "What would your AI agent look like if its shape came from how you actually use it? Move the sliders and watch two agents grow, one interaction at a time.",
+        line: "What would your AI agent look like if its shape came from how you use it? Instead of a static avatar, each agent’s shape develops through its interactions with its user. An interactive prototype, with the engineering decisions behind it.",
       },
     ],
   },
