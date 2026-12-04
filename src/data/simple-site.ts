@@ -52,23 +52,6 @@ export const simpleSite = {
       },
     ],
   },
-  others: [
-    {
-      title: "Bridget",
-      line: "The front door to my digital world. I talk to Bridget, and she figures out who needs to do what.",
-      repo: "https://github.com/haleyparks329/bridget-architecture",
-    },
-    {
-      title: "QA Agents",
-      line: "Agents that investigate bugs, collect evidence, and help me figure out what’s actually broken before changing anything.",
-      repo: "https://github.com/haleyparks329/qa-agents",
-    },
-    {
-      title: "Career Intelligence",
-      line: "An experiment in understanding careers through evidence and experience, rather than reducing people to a list of keywords.",
-      repo: "https://github.com/haleyparks329/career-intelligence",
-    },
-  ],
   contact: {
     email: "haleyparks329@gmail.com",
     linkedin: "https://www.linkedin.com/in/haleyparks329/",

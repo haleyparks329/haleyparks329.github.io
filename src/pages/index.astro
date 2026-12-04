@@ -1,6 +1,6 @@
 ---
 // Home: hello, building philosophies, writing, main projects, standalone projects,
-// other projects, contact.
+// contact.
 // Words live in src/data/simple-site.ts; essays come from Substack at build time.
 import SimpleLayout from "@/layouts/SimpleLayout.astro";
 import { simpleSite as s } from "@/data/simple-site";
@@ -89,22 +89,6 @@ const bare = (url: string) => url.replace(/^https:\/\//, "");
                   {p.title}
                 </a>
                 . {p.line}
-              </li>
-            ))
-          }
-        </ul>
-      </section>
-
-      <section id="other-projects">
-        <h2>Other projects</h2>
-        <ul>
-          {
-            s.others.map((p) => (
-              <li>
-                <span class="s-b">{p.title}</span>. {p.line}
-                <span class="s-from">
-                  <a href={p.repo}>{bare(p.repo)}</a>
-                </span>
               </li>
             ))
           }
